@@ -1,5 +1,20 @@
 # DriveMemo - Historial de cambios
 
+## 0.62.0 (2026-12-29)
+
+- Pestañas: agrupa notas en pestañas sobre el editor y pasa de una a otra. Puedes tener varios grupos, cada uno con su color, y siguen ahí al reiniciar (clic derecho en la lista → Añadir como pestaña, o arrastra notas de la lista a la parte superior del editor)
+- Fecha límite para cada tarea: en una línea con casilla, escribe @tomorrow o @fri y pulsa Espacio, o escribe /due. Las tareas con fecha se reúnen arriba en Hoy (Ctrl+Shift+T)
+- Galería (Ctrl+Shift+I): mira y busca en una sola ventana las imágenes de todas tus notas. El panel izquierdo suma también las notas en pestañas y las notas con imágenes
+- Texto en imágenes: la búsqueda también encuentra palabras dentro de las imágenes, y con clic derecho en una imagen puedes copiar su texto (Windows 10 o posterior)
+- Las búsquedas guardadas aparecen en el panel izquierdo como carpetas, y al hacer clic en el cuadro de búsqueda salen enseguida las recientes
+- Pon imágenes también en las celdas de tablas de archivos txt y md reales (se guardan en una carpeta junto al archivo)
+- Crea marcas de favorito con tus propias imágenes (hasta 10)
+- Configuración: páginas reagrupadas y separadas con líneas, un buscador de ajustes y un botón para restablecer solo la página que ves
+- Lista: arrastra varias carpetas a la vez, copia carpetas enteras, elimina carpetas y notas juntas y ve etiquetas de tipo como TXT
+- Notas adhesivas: número de coincidencias y líneas de vista previa en su lista, cambio de ventana flotante a nota adhesiva en el mismo sitio y menús del color de la nota
+- Más rápido: la lista y la búsqueda con muchas notas, el cambio de nota y la apertura de la papelera. DriveMemo también trabaja menos en reposo
+- Corregido: Ctrl+Z no funcionaba tras visitar otra nota, el texto escrito en una nota duplicada iba a la original, desaparecían los espacios iniciales en las celdas, Siempre visible se desactivaba solo, salían casillas dobles al pegar una lista, las notas nuevas cambiaban de orden y los [[enlaces]] no se actualizaban al cambiar un título dos veces seguidas
+
 ## 0.61.0 (2026-12-27)
 
 - Tablas de verdad dentro de las notas: se ven como celdas; pulsa F5 para elegir celdas y combinarlas, dividirlas, cambiar su tamaño, líneas, fondo, diagonales y alineación. También admiten saltos de línea e imágenes (escribe /table en una línea vacía para crear una)

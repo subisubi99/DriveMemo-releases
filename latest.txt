@@ -1,83 +1,77 @@
-version=0.61.0
+version=0.62.0
 exe=https://raw.githubusercontent.com/subisubi99/DriveMemo-releases/main/DriveMemo.exe
-exe_counted=https://github.com/subisubi99/DriveMemo-releases/releases/download/v0.61.0/DriveMemo-update.exe
-sha256=921c9496bcc1be42598cf6b3418f0d38eb5b98d9306c983e4593f2e0abc42e93
-note_en=Real tables inside notes: tables show as cells; press F5 to pick cells, then merge, split, resize, or change lines, fills, diagonals and alignment. Line breaks and pictures work inside cells too (type /table on an empty line to make one)
-note_en=Table formulas: type =A2+B2 or =SUM(A2:A5) in a cell to get the answer, and it updates when you change the numbers. Click a formula cell to see its formula above the table
-note_en=Paste tables from Excel, Google Sheets, Hangul, Word or the web with their colors, lines and merged cells. Formulas such as totals come along from Excel and Google Sheets
-note_en=Tables keep their look when you save in another format: PDF (new), HTML, Word, Excel and PowerPoint
-note_en=Locked notes: a note is saved encrypted, so opening its file shows nothing readable (right-click in the list → Lock with a password). If you forget the password, no one can open it
-note_en=Import from other apps: files exported from Evernote, Google Keep, Simplenote, Notion and Obsidian (File menu)
-note_en=Full backup and restore: notes, attachments, folders and settings in one zip file (File menu)
-note_en=Daily note (Ctrl+Alt+D), tags inside tags (#work/meeting) and custom shortcuts (Settings menu)
-note_en=Follow the original can be turned on or off for each file type. Notes made from md and txt files now follow changes to the original too, and Ctrl+Z undoes turning it on or off
-note_en=Drop files on the ring button to open them right away, and show DriveMemo in Explorer's Open with list (Settings → File types)
-note_en=List: buttons to jump to the top or bottom while scrolling, notes open in floating windows can be selected, renamed and deleted, and pinned notes stay at the top of their own folder
-note_en=Settings changed on another PC now apply right away without asking (undo from the tip), and a new program icon
-note_en=Fixed: the load-settings window that kept appearing, old PDFs still showing after the original was replaced, checkboxes that needed a second click, and Settings opening slowly the first time
-note_zh=笔记里的真正表格：表格以单元格显示，按 F5 选择单元格，即可合并、拆分、调整宽高，设置边框、底色、斜线和对齐。单元格内可以换行，也可以放图片（在空行输入 /table 新建）
-note_zh=表格计算：在单元格输入 =A2+B2 或 =SUM(A2:A5) 就会得出结果，修改数字后结果也会更新。点击公式单元格，表格上方会显示公式
-note_zh=从 Excel、Google 表格、韩文 Hangul、Word 或网页复制的表格，粘贴后颜色、边框和合并单元格都保留。Excel 和 Google 表格的求和等公式也会一起带入
-note_zh=另存为其他格式时表格也保持原样：PDF（新增）、HTML、Word、Excel、PowerPoint
-note_zh=笔记加锁：笔记加密保存，直接打开文件也无法阅读（在列表中右键 → 用密码锁定）。忘记密码后任何人都无法打开
-note_zh=从其他应用导入：Evernote、Google Keep、Simplenote、Notion、Obsidian 导出的文件（文件菜单）
-note_zh=完整备份与恢复：笔记、附件、文件夹和设置存为一个 zip 文件（文件菜单）
-note_zh=每日笔记（Ctrl+Alt+D）、标签中的标签（#工作/会议）、自定义快捷键（设置菜单）
-note_zh=“跟随原文件”可按文件类型分别开关。由 md、txt 文件创建的笔记也会跟随原文件的更改，开关操作也能用 Ctrl+Z 撤销
-note_zh=把文件拖到圆形按钮上即可直接打开，并可在资源管理器的“打开方式”列表中显示 DriveMemo（设置 → 文件类型）
-note_zh=列表：滚动时出现跳到顶部和底部的按钮；已用浮动窗口打开的笔记也能在列表中选择、重命名和删除；固定的笔记显示在所在文件夹的顶部
-note_zh=在其他电脑上更改的设置会直接应用，不再询问（可在提示气泡中撤销），并换上新的程序图标
-note_zh=修复：加载设置的窗口反复弹出；替换 PDF 原文件后仍显示旧 PDF；复选框需要点两次；设置窗口首次打开较慢
-note_ja=メモの中で本格的な表: 表がセルで表示され、F5 でセルを選んで結合・分割・幅と高さ・罫線・背景・斜線・配置を変えられます。セル内の改行と画像にも対応 (空の行で /table と入力して作成)
-note_ja=表の計算: セルに =A2+B2 や =SUM(A2:A5) と入力すると答えが出て、数字を直すと答えも変わります。計算式のセルをクリックすると表の上に式が表示されます
-note_ja=Excel・Google スプレッドシート・ハングル (Hangul)・Word・Web の表を貼り付けると、色・罫線・結合セルもそのまま。Excel と Google スプレッドシートは合計などの計算式も一緒に入ります
-note_ja=別の形式で保存しても表はそのまま: PDF (新規)・HTML・Word・Excel・PowerPoint
-note_ja=メモのロック: メモを暗号化して保存するので、ファイルを開いても読めません (リストで右クリック → パスワードでロック)。パスワードを忘れると誰も開けません
-note_ja=他のアプリから取り込み: Evernote・Google Keep・Simplenote・Notion・Obsidian から書き出したファイル (ファイル メニュー)
-note_ja=全体バックアップと復元: メモ・添付・フォルダー・設定を 1 つの zip ファイルに (ファイル メニュー)
-note_ja=今日のメモ (Ctrl+Alt+D)、タグの中のタグ (#仕事/会議)、ショートカットの変更 (設定メニュー)
-note_ja=「元ファイルに追従」をファイル形式ごとにオン・オフ。md・txt から作ったメモも元ファイルの変更に追従し、オン・オフも Ctrl+Z で元に戻せます
-note_ja=丸いボタンにファイルをドロップするとすぐ開きます。エクスプローラーの「プログラムから開く」の一覧に DriveMemo を表示 (設定 → ファイルの種類)
-note_ja=リスト: スクロールすると一番上・一番下へ移動するボタン、別ウィンドウで開いたメモもリストで選んで名前の変更・削除、固定したメモはそのフォルダーの一番上に
-note_ja=ほかの PC で変えた設定は確認なしですぐ適用 (吹き出しから元に戻せます)、新しいプログラム アイコン
-note_ja=修正: 設定の読み込み画面が何度も出ていた問題、PDF の元ファイルを差し替えても古い PDF が表示されていた問題、チェックボックスが 1 回で押せなかった問題、設定画面が最初に開くとき遅かった問題
-note_es=Tablas de verdad dentro de las notas: se ven como celdas; pulsa F5 para elegir celdas y combinarlas, dividirlas, cambiar su tamaño, líneas, fondo, diagonales y alineación. También admiten saltos de línea e imágenes (escribe /table en una línea vacía para crear una)
-note_es=Fórmulas en tablas: escribe =A2+B2 o =SUM(A2:A5) en una celda y verás el resultado, que se actualiza al cambiar los números. Haz clic en una celda con fórmula para verla encima de la tabla
-note_es=Pega tablas de Excel, Google Sheets, Hangul, Word o la web con sus colores, líneas y celdas combinadas. Desde Excel y Google Sheets también llegan fórmulas como las sumas
-note_es=Las tablas conservan su aspecto al guardar en otro formato: PDF (nuevo), HTML, Word, Excel y PowerPoint
-note_es=Notas bloqueadas: la nota se guarda cifrada y su archivo no se puede leer (clic derecho en la lista → Bloquear con contraseña). Si olvidas la contraseña, nadie podrá abrirla
-note_es=Importar de otras apps: archivos exportados de Evernote, Google Keep, Simplenote, Notion y Obsidian (menú Archivo)
-note_es=Copia completa y restauración: notas, adjuntos, carpetas y ajustes en un solo archivo zip (menú Archivo)
-note_es=Nota diaria (Ctrl+Alt+D), etiquetas dentro de etiquetas (#trabajo/reunión) y atajos personalizados (menú Configuración)
-note_es=«Seguir el original» se activa o desactiva por tipo de archivo. Las notas creadas desde md y txt también siguen los cambios del original, y Ctrl+Z deshace la activación
-note_es=Suelta archivos en el botón redondo para abrirlos al momento, y muestra DriveMemo en la lista «Abrir con» del Explorador (Configuración → Tipos de archivo)
-note_es=Lista: botones para ir al principio o al final al desplazarte, las notas abiertas en ventanas flotantes se pueden elegir, renombrar y eliminar, y las notas fijadas quedan arriba en su carpeta
-note_es=Los ajustes cambiados en otro PC se aplican al momento sin preguntar (se deshacen desde el globo), y nuevo icono del programa
-note_es=Corregido: la ventana de cargar ajustes que aparecía una y otra vez, PDF antiguos que seguían viéndose tras cambiar el original, casillas que necesitaban un segundo clic y la primera apertura lenta de Configuración
-note_ru=Настоящие таблицы в заметках: таблица показана ячейками; нажмите F5, чтобы выбрать ячейки, и объединяйте, делите, меняйте размер, линии, фон, диагонали и выравнивание. В ячейках работают переносы строк и картинки (новая таблица — /table в пустой строке)
-note_ru=Формулы в таблицах: введите в ячейку =A2+B2 или =SUM(A2:A5) — появится ответ, который обновляется при изменении чисел. Щёлкните ячейку с формулой, и она появится над таблицей
-note_ru=Вставляйте таблицы из Excel, Google Таблиц, Hangul, Word и с сайтов с цветами, линиями и объединёнными ячейками. Из Excel и Google Таблиц переносятся и формулы, например суммы
-note_ru=Таблицы сохраняют вид при сохранении в другом формате: PDF (новое), HTML, Word, Excel и PowerPoint
-note_ru=Блокировка заметок: заметка сохраняется в зашифрованном виде, и её файл нельзя прочитать (правый щелчок в списке → Заблокировать паролем). Если забыть пароль, открыть её не сможет никто
-note_ru=Импорт из других приложений: файлы, выгруженные из Evernote, Google Keep, Simplenote, Notion и Obsidian (меню «Файл»)
-note_ru=Полная резервная копия и восстановление: заметки, вложения, папки и настройки в одном zip-файле (меню «Файл»)
-note_ru=Заметка дня (Ctrl+Alt+D), теги внутри тегов (#работа/встреча) и свои сочетания клавиш (меню «Настройки»)
-note_ru=«Следить за оригиналом» включается отдельно для каждого типа файлов. Заметки из файлов md и txt тоже следуют за изменениями оригинала, а включение и выключение отменяется Ctrl+Z
-note_ru=Перетащите файлы на круглую кнопку, чтобы сразу их открыть; DriveMemo можно показать в списке «Открыть с помощью» Проводника (Настройки → Типы файлов)
-note_ru=Список: при прокрутке появляются кнопки перехода в начало и конец; заметки в отдельных окнах можно выбирать, переименовывать и удалять; закреплённые заметки остаются вверху своей папки
-note_ru=Настройки, изменённые на другом ПК, применяются сразу без вопросов (отменить можно в подсказке), и новый значок программы
-note_ru=Исправлено: постоянно появлявшееся окно загрузки настроек, старый PDF после замены оригинала, флажки, срабатывавшие со второго щелчка, и медленное первое открытие настроек
+exe_counted=https://github.com/subisubi99/DriveMemo-releases/releases/download/v0.62.0/DriveMemo-update.exe
+sha256=cf90411d0362410d05c4e896478a2a8b4fc30314b59747f1485c7bd4cc94393f
+note_en=Tabs: group notes as tabs above the editor and switch between them. You can keep several groups, each with its own color, and they are still there after a restart (right-click in the list → Add as Tab, or drag notes from the list to the top of the editor)
+note_en=Due dates for each to-do: on a checkbox line, type @tomorrow or @fri and press Space, or type /due. To-dos with a due date gather at the top of Today (Ctrl+Shift+T)
+note_en=Gallery (Ctrl+Shift+I): see and find the pictures from all your notes in one window. The left pane also gains notes in tabs and notes with pictures
+note_en=Text in pictures: search also finds words inside pictures, and you can right-click a picture to copy its text (Windows 10 or later)
+note_en=Saved searches appear in the left pane like folders, and clicking the search box shows recent searches right away
+note_en=Put pictures in table cells of real txt and md files too (they are kept in a folder next to the file)
+note_en=Make favorite marks from your own pictures (up to 10)
+note_en=Settings: pages regrouped with dividing lines, a search box for settings, and a button to reset only the page you are viewing
+note_en=List: drag several folders at once, copy whole folders, delete folders and notes together, and see file type labels such as TXT
+note_en=Sticky notes: match counts and preview lines in the sticky list, switch a note between floating window and sticky note in place, and menus that match the sticky color
+note_en=Faster: the list and search with many notes, switching notes and opening the trash. DriveMemo also does less while idle
+note_en=Fixed: Ctrl+Z not working after visiting another note, text typed in a duplicated note going into the original, leading spaces disappearing in table cells, always on top turning off by itself, double checkboxes when pasting a checklist, new notes changing order, and [[links]] not following when a title is changed twice in a row
+note_zh=标签页：把笔记组成标签页，在编辑区上方来回切换。可以有多个标签组，每组颜色不同，重启后仍在（在列表中右键 → 添加为标签页，或从列表拖到编辑区顶部）
+note_zh=每条待办都可设截止日期：在复选框行输入 @tomorrow 或 @fri 再按空格，或输入 /due。有截止日期的待办会集中在“今日”(Ctrl+Shift+T) 的最上方
+note_zh=图库 (Ctrl+Shift+I)：在一个窗口中查看和查找所有笔记里的图片。左侧栏也新增了标签页中的笔记和含图片的笔记
+note_zh=图片中的文字：搜索时也能找到图片里的文字，右键单击图片即可复制其中的文字（Windows 10 及以上）
+note_zh=已保存的搜索会像文件夹一样显示在左侧栏，点击搜索框会立即显示最近的搜索
+note_zh=实际的 txt、md 文件的表格单元格中也能放图片（图片保存在该文件旁边的文件夹中）
+note_zh=用自己的图片制作收藏标记（最多 10 个）
+note_zh=设置：重新整理页面并加上分隔线，可以搜索设置项，也可以只把当前页面恢复为默认值
+note_zh=列表：可同时拖动多个文件夹、整个复制文件夹、一起删除文件夹和笔记，并显示 TXT 等类型标签
+note_zh=便利贴：便利贴列表显示匹配数和预览行数，浮动窗口与便利贴可原地互换，菜单颜色也与便利贴一致
+note_zh=更快：笔记很多时的列表与搜索、切换笔记、打开回收站。空闲时的后台工作也减少了
+note_zh=修复：切换到其他笔记再回来后 Ctrl+Z 失效、在复制出的笔记中输入的文字进入原笔记、表格单元格开头的空格消失、窗口置顶自行取消、粘贴清单时出现两个复选框、新笔记的顺序改变，以及连续更改标题时 [[链接]] 没有跟着更新
+note_ja=タブ: メモをタブにまとめて、エディターの上で切り替えられます。グループは複数作れて色もそれぞれ違い、再起動してもそのままです (一覧で右クリック → タブとして追加、または一覧からエディターの一番上にドラッグ)
+note_ja=ToDo ごとの期限: チェックボックスの行で @tomorrow や @fri と入力してスペースキー、または /due。期限のある ToDo は「今日のまとめ」(Ctrl+Shift+T) の一番上に集まります
+note_ja=ギャラリー (Ctrl+Shift+I): すべてのメモの画像を 1 つのウィンドウで見て探せます。左パネルにはタブにまとめたメモと画像のあるメモも加わりました
+note_ja=画像内の文字: 検索で画像に書かれた文字も見つかり、画像を右クリックして文字をコピーできます (Windows 10 以降)
+note_ja=保存した検索が左パネルにフォルダーのように並び、検索欄をクリックすると最近の検索がすぐ出ます
+note_ja=実際の txt・md ファイルの表のセルにも画像を入れられます (画像はそのファイルの隣のフォルダーに保存)
+note_ja=自分の画像でお気に入りマークを作成 (10 個まで)
+note_ja=設定: ページをまとめ直して線で区切り、設定の検索と、表示中のページだけを既定値に戻すボタンを追加
+note_ja=一覧: 複数のフォルダーをまとめてドラッグ、フォルダーごとコピー、フォルダーとメモを一緒に削除、TXT などの種類ラベルを表示
+note_ja=付箋: 付箋の一覧に見つかった数とプレビュー行数、フローティングウィンドウと付箋をその場で切り替え、メニューも付箋の色に
+note_ja=より速く: メモが多いときの一覧と検索、メモの切り替え、ゴミ箱を開く動作。何もしていないときの処理も減らしました
+note_ja=修正: 別のメモに移って戻ると Ctrl+Z が効かない、複製したメモに入力した文字が元のメモに入る、表のセルの先頭の空白が消える、常に手前に表示が勝手に外れる、チェックリストを貼り付けるとチェックボックスが 2 つになる、新しいメモの順番が変わる問題、タイトルを続けて変えると [[リンク]] が追従しなかった問題
+note_es=Pestañas: agrupa notas en pestañas sobre el editor y pasa de una a otra. Puedes tener varios grupos, cada uno con su color, y siguen ahí al reiniciar (clic derecho en la lista → Añadir como pestaña, o arrastra notas de la lista a la parte superior del editor)
+note_es=Fecha límite para cada tarea: en una línea con casilla, escribe @tomorrow o @fri y pulsa Espacio, o escribe /due. Las tareas con fecha se reúnen arriba en Hoy (Ctrl+Shift+T)
+note_es=Galería (Ctrl+Shift+I): mira y busca en una sola ventana las imágenes de todas tus notas. El panel izquierdo suma también las notas en pestañas y las notas con imágenes
+note_es=Texto en imágenes: la búsqueda también encuentra palabras dentro de las imágenes, y con clic derecho en una imagen puedes copiar su texto (Windows 10 o posterior)
+note_es=Las búsquedas guardadas aparecen en el panel izquierdo como carpetas, y al hacer clic en el cuadro de búsqueda salen enseguida las recientes
+note_es=Pon imágenes también en las celdas de tablas de archivos txt y md reales (se guardan en una carpeta junto al archivo)
+note_es=Crea marcas de favorito con tus propias imágenes (hasta 10)
+note_es=Configuración: páginas reagrupadas y separadas con líneas, un buscador de ajustes y un botón para restablecer solo la página que ves
+note_es=Lista: arrastra varias carpetas a la vez, copia carpetas enteras, elimina carpetas y notas juntas y ve etiquetas de tipo como TXT
+note_es=Notas adhesivas: número de coincidencias y líneas de vista previa en su lista, cambio de ventana flotante a nota adhesiva en el mismo sitio y menús del color de la nota
+note_es=Más rápido: la lista y la búsqueda con muchas notas, el cambio de nota y la apertura de la papelera. DriveMemo también trabaja menos en reposo
+note_es=Corregido: Ctrl+Z no funcionaba tras visitar otra nota, el texto escrito en una nota duplicada iba a la original, desaparecían los espacios iniciales en las celdas, Siempre visible se desactivaba solo, salían casillas dobles al pegar una lista, las notas nuevas cambiaban de orden y los [[enlaces]] no se actualizaban al cambiar un título dos veces seguidas
+note_ru=Вкладки: собирайте заметки во вкладки над редактором и переключайтесь между ними. Групп может быть несколько, у каждой свой цвет, и они сохраняются после перезапуска (правый щелчок в списке → Добавить как вкладку или перетащите заметки из списка к верхнему краю редактора)
+note_ru=Срок для каждого дела: в строке с флажком введите @tomorrow или @fri и нажмите пробел либо введите /due. Дела со сроком собираются вверху окна «Сегодня» (Ctrl+Shift+T)
+note_ru=Галерея (Ctrl+Shift+I): просмотр и поиск картинок из всех заметок в одном окне. В левой панели появились также заметки во вкладках и заметки с картинками
+note_ru=Текст на картинках: поиск находит и слова на картинках, а правым щелчком по картинке можно скопировать её текст (Windows 10 и новее)
+note_ru=Сохранённые поиски видны в левой панели как папки, а щелчок по полю поиска сразу показывает недавние запросы
+note_ru=Картинки можно вставлять и в ячейки таблиц настоящих файлов txt и md (они хранятся в папке рядом с файлом)
+note_ru=Метки избранного из собственных картинок (до 10)
+note_ru=Настройки: страницы перегруппированы и разделены линиями, есть поиск по настройкам и кнопка сброса только открытой страницы
+note_ru=Список: перетаскивание нескольких папок сразу, копирование папок целиком, удаление папок вместе с заметками и метки типа файла, например TXT
+note_ru=Стикеры: число совпадений и строки предпросмотра в списке стикеров, превращение плавающего окна в стикер и обратно на том же месте, меню в цвет стикера
+note_ru=Быстрее: список и поиск при большом числе заметок, переключение заметок и открытие корзины. В простое DriveMemo тоже делает меньше работы
+note_ru=Исправлено: Ctrl+Z не работал после перехода в другую заметку и обратно, текст из дубликата заметки попадал в оригинал, пропадали пробелы в начале ячеек, режим «Поверх других окон» сам отключался, при вставке списка дел появлялись двойные флажки, менялся порядок новых заметок; [[ссылки]] не обновлялись, если менять заголовок несколько раз подряд
 notes:
-- 메모 안의 표를 한글처럼: 표가 칸으로 보이고, F5로 칸을 골라 합치기·나누기·너비와 높이·선·배경·대각선·맞춤을 바꿈. 칸 안 줄바꿈과 그림도 됨 (만들기 = 빈 줄에서 /표)
-- 표 계산: 칸에 =A2+B2나 =SUM(A2:A5)를 치면 답이 나오고, 숫자를 고치면 답도 바뀜. 계산식 칸을 누르면 표 위에 식이 보임
-- 엑셀·구글 시트·한글·워드·웹의 표를 복사해 붙이면 색·선·합친 칸까지 그대로. 엑셀과 구글 시트는 합계 같은 계산식도 함께
-- 다른 형식으로 저장할 때 표도 그대로: PDF(새로 추가)·HTML·워드·엑셀·파워포인트
-- 메모 잠금: 메모를 암호로 바꿔 저장해 파일을 열어 봐도 읽을 수 없음 (목록 오른쪽 클릭 → 암호로 잠그기). 암호를 잊으면 아무도 열 수 없음
-- 다른 앱에서 가져오기: 에버노트·구글 킵·Simplenote·노션·옵시디언에서 내보낸 파일 (파일 메뉴)
-- 전체 백업과 되살리기: 메모·첨부·폴더·설정을 zip 파일 하나로 (파일 메뉴)
-- 오늘 메모 (Ctrl+Alt+D), 태그 안의 태그 (#일/회의), 단축키 바꾸기 (설정 메뉴)
-- 원본 따라가기를 파일 형식마다 켜고 끔. md·txt로 만든 메모도 원본 파일이 바뀌면 따라가고, 켜고 끈 것도 Ctrl+Z로 되돌림
-- 원형 단추에 파일을 놓으면 바로 열림, 탐색기의 연결 프로그램 목록에 DriveMemo 보이기 (환경 설정 → 파일 형식)
-- 목록: 스크롤하면 맨 위·맨 아래로 가는 단추, 팝업으로 띄운 메모도 목록에서 고르고 이름 바꾸기·지우기, 고정한 메모는 그 폴더 맨 위에
-- 다른 PC에서 바꾼 설정은 묻지 않고 바로 적용 (말풍선에서 되돌리기), 새 프로그램 아이콘
-- 고침: 다른 PC의 설정 불러오기 창이 자꾸 뜨던 것, PDF 원본을 바꿔도 예전 PDF가 보이던 것, 체크 칸이 한 번에 안 눌리던 것, 환경 설정 창이 처음에 느리게 열리던 것
+- 문서 탭: 메모를 탭으로 묶어 편집창 위에서 오감. 묶음을 여러 개 만들 수 있고 묶음마다 색이 다르며, 껐다 켜도 그대로 (목록 오른쪽 클릭 → 탭으로 붙이기, 또는 목록에서 끌어 편집창 맨 위에 놓기)
+- 할 일마다 기한: 체크 칸 줄에서 @내일이나 @금요일을 치고 스페이스바, 또는 /기한. 기한이 있는 할 일은 오늘 볼 것(Ctrl+Shift+T) 맨 위에 모임
+- 갤러리 (Ctrl+Shift+I): 모든 메모의 그림을 한 창에서 보고 찾기. 왼쪽 칸에 탭으로 묶인 메모와 그림 파일 있는 메모도 추가
+- 그림 속 글자: 검색하면 그림에 적힌 글자도 찾고, 그림 오른쪽 클릭 → 그림 속 글자 복사 (윈도우 10 이상)
+- 저장한 검색이 왼쪽 칸에 폴더처럼 보이고, 검색 칸을 누르면 최근 검색이 바로 뜸
+- 실제 txt·md 파일의 표 칸에도 그림 넣기 (그림은 그 파일 옆 '파일이름_그림' 폴더에)
+- 내 그림으로 즐겨찾기 표시 만들기 (10개까지)
+- 환경 설정: 페이지를 다시 묶고 줄로 나눔, 설정 찾기, 보고 있는 페이지만 기본값으로 되돌리기
+- 목록: 폴더 여러 개를 한꺼번에 끌어 옮기기, 폴더째 복사, 폴더와 메모를 섞어 지우기, TXT 같은 종류 표시
+- 포스트잇: 목록에서 찾은 개수와 미리 보기 줄 수, 팝업 창과 포스트잇을 그 자리에서 서로 바꾸기, 메뉴도 포스트잇 색으로
+- 더 빠르게: 메모가 많을 때 목록과 검색, 메모 바꾸기, 휴지통 열기. 가만히 있을 때 하는 일도 줄임
+- 고침: 다른 메모에 다녀오면 Ctrl+Z가 안 되던 것, 복제한 메모에 친 글이 원본에 들어가던 것, 표 칸의 앞 띄어쓰기가 없어지던 것, 늘 맨 위가 풀리던 것, 체크리스트를 붙이면 칸이 둘이 되던 것, 새 메모의 순서가 바뀌던 것, 제목을 연달아 바꾸면 [[링크]]가 안 따라오던 것

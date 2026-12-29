@@ -1,5 +1,20 @@
 # DriveMemo - Changelog
 
+## 0.62.0 (2026-12-29)
+
+- Tabs: group notes as tabs above the editor and switch between them. You can keep several groups, each with its own color, and they are still there after a restart (right-click in the list → Add as Tab, or drag notes from the list to the top of the editor)
+- Due dates for each to-do: on a checkbox line, type @tomorrow or @fri and press Space, or type /due. To-dos with a due date gather at the top of Today (Ctrl+Shift+T)
+- Gallery (Ctrl+Shift+I): see and find the pictures from all your notes in one window. The left pane also gains notes in tabs and notes with pictures
+- Text in pictures: search also finds words inside pictures, and you can right-click a picture to copy its text (Windows 10 or later)
+- Saved searches appear in the left pane like folders, and clicking the search box shows recent searches right away
+- Put pictures in table cells of real txt and md files too (they are kept in a folder next to the file)
+- Make favorite marks from your own pictures (up to 10)
+- Settings: pages regrouped with dividing lines, a search box for settings, and a button to reset only the page you are viewing
+- List: drag several folders at once, copy whole folders, delete folders and notes together, and see file type labels such as TXT
+- Sticky notes: match counts and preview lines in the sticky list, switch a note between floating window and sticky note in place, and menus that match the sticky color
+- Faster: the list and search with many notes, switching notes and opening the trash. DriveMemo also does less while idle
+- Fixed: Ctrl+Z not working after visiting another note, text typed in a duplicated note going into the original, leading spaces disappearing in table cells, always on top turning off by itself, double checkboxes when pasting a checklist, new notes changing order, and [[links]] not following when a title is changed twice in a row
+
 ## 0.61.0 (2026-12-27)
 
 - Real tables inside notes: tables show as cells; press F5 to pick cells, then merge, split, resize, or change lines, fills, diagonals and alignment. Line breaks and pictures work inside cells too (type /table on an empty line to make one)

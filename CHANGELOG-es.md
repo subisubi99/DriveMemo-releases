@@ -1,5 +1,12 @@
 # DriveMemo - Historial de cambios
 
+## 0.62.1 (2026-12-30)
+
+- Corregido: la ventana podía ponerse negra un momento al arrastrar la línea divisoria o al abrir y cerrar el panel izquierdo (en algunos PC con monitores de distinta escala)
+- Corregido: al cambiar el tema podía aparecer un instante una ventana en un lugar que no correspondía (en algunos PC con monitores de distinta escala)
+- Corregido: al arrastrar la línea divisoria hacia la izquierda se estiraba una franja oscura en el lado derecho del editor
+- En Configuración → Tema, al elegir «Solo temas claros» o «Solo temas oscuros», «Cambiar de tema ahora» lo tiene en cuenta enseguida, sin pulsar antes Aceptar
+
 ## 0.62.0 (2026-12-29)
 
 - Pestañas: agrupa notas en pestañas sobre el editor y pasa de una a otra. Puedes tener varios grupos, cada uno con su color, y siguen ahí al reiniciar (clic derecho en la lista → Añadir como pestaña, o arrastra notas de la lista a la parte superior del editor)

@@ -1,5 +1,12 @@
 # DriveMemo - Changelog
 
+## 0.62.1 (2026-12-30)
+
+- Fixed: the window could turn black for a moment while dragging the split line or opening and closing the left pane (on some PCs with monitors at different scaling)
+- Fixed: a window could flash in an unrelated spot when the theme changed (on some PCs with monitors at different scaling)
+- Fixed: a dark band stretched along the right side of the editor while dragging the split line to the left
+- In Settings → Theme, choosing 'Light themes only' or 'Dark themes only' now applies to 'Switch Theme Now' right away, before you click OK
+
 ## 0.62.0 (2026-12-29)
 
 - Tabs: group notes as tabs above the editor and switch between them. You can keep several groups, each with its own color, and they are still there after a restart (right-click in the list → Add as Tab, or drag notes from the list to the top of the editor)

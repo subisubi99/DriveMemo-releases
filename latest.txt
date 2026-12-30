@@ -1,77 +1,29 @@
-version=0.62.0
+version=0.62.1
 exe=https://raw.githubusercontent.com/subisubi99/DriveMemo-releases/main/DriveMemo.exe
-exe_counted=https://github.com/subisubi99/DriveMemo-releases/releases/download/v0.62.0/DriveMemo-update.exe
-sha256=cf90411d0362410d05c4e896478a2a8b4fc30314b59747f1485c7bd4cc94393f
-note_en=Tabs: group notes as tabs above the editor and switch between them. You can keep several groups, each with its own color, and they are still there after a restart (right-click in the list → Add as Tab, or drag notes from the list to the top of the editor)
-note_en=Due dates for each to-do: on a checkbox line, type @tomorrow or @fri and press Space, or type /due. To-dos with a due date gather at the top of Today (Ctrl+Shift+T)
-note_en=Gallery (Ctrl+Shift+I): see and find the pictures from all your notes in one window. The left pane also gains notes in tabs and notes with pictures
-note_en=Text in pictures: search also finds words inside pictures, and you can right-click a picture to copy its text (Windows 10 or later)
-note_en=Saved searches appear in the left pane like folders, and clicking the search box shows recent searches right away
-note_en=Put pictures in table cells of real txt and md files too (they are kept in a folder next to the file)
-note_en=Make favorite marks from your own pictures (up to 10)
-note_en=Settings: pages regrouped with dividing lines, a search box for settings, and a button to reset only the page you are viewing
-note_en=List: drag several folders at once, copy whole folders, delete folders and notes together, and see file type labels such as TXT
-note_en=Sticky notes: match counts and preview lines in the sticky list, switch a note between floating window and sticky note in place, and menus that match the sticky color
-note_en=Faster: the list and search with many notes, switching notes and opening the trash. DriveMemo also does less while idle
-note_en=Fixed: Ctrl+Z not working after visiting another note, text typed in a duplicated note going into the original, leading spaces disappearing in table cells, always on top turning off by itself, double checkboxes when pasting a checklist, new notes changing order, and [[links]] not following when a title is changed twice in a row
-note_zh=标签页：把笔记组成标签页，在编辑区上方来回切换。可以有多个标签组，每组颜色不同，重启后仍在（在列表中右键 → 添加为标签页，或从列表拖到编辑区顶部）
-note_zh=每条待办都可设截止日期：在复选框行输入 @tomorrow 或 @fri 再按空格，或输入 /due。有截止日期的待办会集中在“今日”(Ctrl+Shift+T) 的最上方
-note_zh=图库 (Ctrl+Shift+I)：在一个窗口中查看和查找所有笔记里的图片。左侧栏也新增了标签页中的笔记和含图片的笔记
-note_zh=图片中的文字：搜索时也能找到图片里的文字，右键单击图片即可复制其中的文字（Windows 10 及以上）
-note_zh=已保存的搜索会像文件夹一样显示在左侧栏，点击搜索框会立即显示最近的搜索
-note_zh=实际的 txt、md 文件的表格单元格中也能放图片（图片保存在该文件旁边的文件夹中）
-note_zh=用自己的图片制作收藏标记（最多 10 个）
-note_zh=设置：重新整理页面并加上分隔线，可以搜索设置项，也可以只把当前页面恢复为默认值
-note_zh=列表：可同时拖动多个文件夹、整个复制文件夹、一起删除文件夹和笔记，并显示 TXT 等类型标签
-note_zh=便利贴：便利贴列表显示匹配数和预览行数，浮动窗口与便利贴可原地互换，菜单颜色也与便利贴一致
-note_zh=更快：笔记很多时的列表与搜索、切换笔记、打开回收站。空闲时的后台工作也减少了
-note_zh=修复：切换到其他笔记再回来后 Ctrl+Z 失效、在复制出的笔记中输入的文字进入原笔记、表格单元格开头的空格消失、窗口置顶自行取消、粘贴清单时出现两个复选框、新笔记的顺序改变，以及连续更改标题时 [[链接]] 没有跟着更新
-note_ja=タブ: メモをタブにまとめて、エディターの上で切り替えられます。グループは複数作れて色もそれぞれ違い、再起動してもそのままです (一覧で右クリック → タブとして追加、または一覧からエディターの一番上にドラッグ)
-note_ja=ToDo ごとの期限: チェックボックスの行で @tomorrow や @fri と入力してスペースキー、または /due。期限のある ToDo は「今日のまとめ」(Ctrl+Shift+T) の一番上に集まります
-note_ja=ギャラリー (Ctrl+Shift+I): すべてのメモの画像を 1 つのウィンドウで見て探せます。左パネルにはタブにまとめたメモと画像のあるメモも加わりました
-note_ja=画像内の文字: 検索で画像に書かれた文字も見つかり、画像を右クリックして文字をコピーできます (Windows 10 以降)
-note_ja=保存した検索が左パネルにフォルダーのように並び、検索欄をクリックすると最近の検索がすぐ出ます
-note_ja=実際の txt・md ファイルの表のセルにも画像を入れられます (画像はそのファイルの隣のフォルダーに保存)
-note_ja=自分の画像でお気に入りマークを作成 (10 個まで)
-note_ja=設定: ページをまとめ直して線で区切り、設定の検索と、表示中のページだけを既定値に戻すボタンを追加
-note_ja=一覧: 複数のフォルダーをまとめてドラッグ、フォルダーごとコピー、フォルダーとメモを一緒に削除、TXT などの種類ラベルを表示
-note_ja=付箋: 付箋の一覧に見つかった数とプレビュー行数、フローティングウィンドウと付箋をその場で切り替え、メニューも付箋の色に
-note_ja=より速く: メモが多いときの一覧と検索、メモの切り替え、ゴミ箱を開く動作。何もしていないときの処理も減らしました
-note_ja=修正: 別のメモに移って戻ると Ctrl+Z が効かない、複製したメモに入力した文字が元のメモに入る、表のセルの先頭の空白が消える、常に手前に表示が勝手に外れる、チェックリストを貼り付けるとチェックボックスが 2 つになる、新しいメモの順番が変わる問題、タイトルを続けて変えると [[リンク]] が追従しなかった問題
-note_es=Pestañas: agrupa notas en pestañas sobre el editor y pasa de una a otra. Puedes tener varios grupos, cada uno con su color, y siguen ahí al reiniciar (clic derecho en la lista → Añadir como pestaña, o arrastra notas de la lista a la parte superior del editor)
-note_es=Fecha límite para cada tarea: en una línea con casilla, escribe @tomorrow o @fri y pulsa Espacio, o escribe /due. Las tareas con fecha se reúnen arriba en Hoy (Ctrl+Shift+T)
-note_es=Galería (Ctrl+Shift+I): mira y busca en una sola ventana las imágenes de todas tus notas. El panel izquierdo suma también las notas en pestañas y las notas con imágenes
-note_es=Texto en imágenes: la búsqueda también encuentra palabras dentro de las imágenes, y con clic derecho en una imagen puedes copiar su texto (Windows 10 o posterior)
-note_es=Las búsquedas guardadas aparecen en el panel izquierdo como carpetas, y al hacer clic en el cuadro de búsqueda salen enseguida las recientes
-note_es=Pon imágenes también en las celdas de tablas de archivos txt y md reales (se guardan en una carpeta junto al archivo)
-note_es=Crea marcas de favorito con tus propias imágenes (hasta 10)
-note_es=Configuración: páginas reagrupadas y separadas con líneas, un buscador de ajustes y un botón para restablecer solo la página que ves
-note_es=Lista: arrastra varias carpetas a la vez, copia carpetas enteras, elimina carpetas y notas juntas y ve etiquetas de tipo como TXT
-note_es=Notas adhesivas: número de coincidencias y líneas de vista previa en su lista, cambio de ventana flotante a nota adhesiva en el mismo sitio y menús del color de la nota
-note_es=Más rápido: la lista y la búsqueda con muchas notas, el cambio de nota y la apertura de la papelera. DriveMemo también trabaja menos en reposo
-note_es=Corregido: Ctrl+Z no funcionaba tras visitar otra nota, el texto escrito en una nota duplicada iba a la original, desaparecían los espacios iniciales en las celdas, Siempre visible se desactivaba solo, salían casillas dobles al pegar una lista, las notas nuevas cambiaban de orden y los [[enlaces]] no se actualizaban al cambiar un título dos veces seguidas
-note_ru=Вкладки: собирайте заметки во вкладки над редактором и переключайтесь между ними. Групп может быть несколько, у каждой свой цвет, и они сохраняются после перезапуска (правый щелчок в списке → Добавить как вкладку или перетащите заметки из списка к верхнему краю редактора)
-note_ru=Срок для каждого дела: в строке с флажком введите @tomorrow или @fri и нажмите пробел либо введите /due. Дела со сроком собираются вверху окна «Сегодня» (Ctrl+Shift+T)
-note_ru=Галерея (Ctrl+Shift+I): просмотр и поиск картинок из всех заметок в одном окне. В левой панели появились также заметки во вкладках и заметки с картинками
-note_ru=Текст на картинках: поиск находит и слова на картинках, а правым щелчком по картинке можно скопировать её текст (Windows 10 и новее)
-note_ru=Сохранённые поиски видны в левой панели как папки, а щелчок по полю поиска сразу показывает недавние запросы
-note_ru=Картинки можно вставлять и в ячейки таблиц настоящих файлов txt и md (они хранятся в папке рядом с файлом)
-note_ru=Метки избранного из собственных картинок (до 10)
-note_ru=Настройки: страницы перегруппированы и разделены линиями, есть поиск по настройкам и кнопка сброса только открытой страницы
-note_ru=Список: перетаскивание нескольких папок сразу, копирование папок целиком, удаление папок вместе с заметками и метки типа файла, например TXT
-note_ru=Стикеры: число совпадений и строки предпросмотра в списке стикеров, превращение плавающего окна в стикер и обратно на том же месте, меню в цвет стикера
-note_ru=Быстрее: список и поиск при большом числе заметок, переключение заметок и открытие корзины. В простое DriveMemo тоже делает меньше работы
-note_ru=Исправлено: Ctrl+Z не работал после перехода в другую заметку и обратно, текст из дубликата заметки попадал в оригинал, пропадали пробелы в начале ячеек, режим «Поверх других окон» сам отключался, при вставке списка дел появлялись двойные флажки, менялся порядок новых заметок; [[ссылки]] не обновлялись, если менять заголовок несколько раз подряд
+exe_counted=https://github.com/subisubi99/DriveMemo-releases/releases/download/v0.62.1/DriveMemo-update.exe
+sha256=96a9a8778e055223ce228ffc1f22df247bad165782d8f3a72bdb69883104c91a
+note_en=Fixed: the window could turn black for a moment while dragging the split line or opening and closing the left pane (on some PCs with monitors at different scaling)
+note_en=Fixed: a window could flash in an unrelated spot when the theme changed (on some PCs with monitors at different scaling)
+note_en=Fixed: a dark band stretched along the right side of the editor while dragging the split line to the left
+note_en=In Settings → Theme, choosing 'Light themes only' or 'Dark themes only' now applies to 'Switch Theme Now' right away, before you click OK
+note_zh=修复：拖动分隔线或打开、关闭左侧栏时，窗口可能短暂变黑的问题（部分使用不同缩放比例显示器的电脑）
+note_zh=修复：切换主题时，不相关的位置可能闪现一个窗口的问题（部分使用不同缩放比例显示器的电脑）
+note_zh=修复：向左拖动分隔线时，编辑器右侧出现被拉长的黑色条带的问题
+note_zh=在“设置 → 主题”中选择“仅浅色主题”或“仅深色主题”后，无需先点“确定”，“立即切换主题”就会马上按此选择
+note_ja=修正：境界線をドラッグしたり左パネルを開閉したりすると、ウィンドウが一瞬真っ黒になることがある問題（拡大率の異なるモニターを使う一部の PC）
+note_ja=修正：テーマが変わる瞬間に、関係のない場所にウィンドウが一瞬現れることがある問題（拡大率の異なるモニターを使う一部の PC）
+note_ja=修正：境界線を左へドラッグすると、エディターの右側に黒い帯が伸びて見える問題
+note_ja=設定 → テーマで「明るいテーマのみ」「暗いテーマのみ」を選ぶと、OK を押す前でも「今すぐテーマを切り替え」にすぐ反映されます
+note_es=Corregido: la ventana podía ponerse negra un momento al arrastrar la línea divisoria o al abrir y cerrar el panel izquierdo (en algunos PC con monitores de distinta escala)
+note_es=Corregido: al cambiar el tema podía aparecer un instante una ventana en un lugar que no correspondía (en algunos PC con monitores de distinta escala)
+note_es=Corregido: al arrastrar la línea divisoria hacia la izquierda se estiraba una franja oscura en el lado derecho del editor
+note_es=En Configuración → Tema, al elegir «Solo temas claros» o «Solo temas oscuros», «Cambiar de tema ahora» lo tiene en cuenta enseguida, sin pulsar antes Aceptar
+note_ru=Исправлено: окно могло на мгновение почернеть при перетаскивании разделительной линии или открытии и закрытии левой панели (на некоторых ПК с мониторами разного масштаба)
+note_ru=Исправлено: при смене темы в постороннем месте могло мелькнуть окно (на некоторых ПК с мониторами разного масштаба)
+note_ru=Исправлено: при перетаскивании разделительной линии влево справа в редакторе растягивалась тёмная полоса
+note_ru=В «Настройки → Тема» выбор «Только светлые» или «Только тёмные» сразу учитывается командой «Сменить тему сейчас», ещё до нажатия OK
 notes:
-- 문서 탭: 메모를 탭으로 묶어 편집창 위에서 오감. 묶음을 여러 개 만들 수 있고 묶음마다 색이 다르며, 껐다 켜도 그대로 (목록 오른쪽 클릭 → 탭으로 붙이기, 또는 목록에서 끌어 편집창 맨 위에 놓기)
-- 할 일마다 기한: 체크 칸 줄에서 @내일이나 @금요일을 치고 스페이스바, 또는 /기한. 기한이 있는 할 일은 오늘 볼 것(Ctrl+Shift+T) 맨 위에 모임
-- 갤러리 (Ctrl+Shift+I): 모든 메모의 그림을 한 창에서 보고 찾기. 왼쪽 칸에 탭으로 묶인 메모와 그림 파일 있는 메모도 추가
-- 그림 속 글자: 검색하면 그림에 적힌 글자도 찾고, 그림 오른쪽 클릭 → 그림 속 글자 복사 (윈도우 10 이상)
-- 저장한 검색이 왼쪽 칸에 폴더처럼 보이고, 검색 칸을 누르면 최근 검색이 바로 뜸
-- 실제 txt·md 파일의 표 칸에도 그림 넣기 (그림은 그 파일 옆 '파일이름_그림' 폴더에)
-- 내 그림으로 즐겨찾기 표시 만들기 (10개까지)
-- 환경 설정: 페이지를 다시 묶고 줄로 나눔, 설정 찾기, 보고 있는 페이지만 기본값으로 되돌리기
-- 목록: 폴더 여러 개를 한꺼번에 끌어 옮기기, 폴더째 복사, 폴더와 메모를 섞어 지우기, TXT 같은 종류 표시
-- 포스트잇: 목록에서 찾은 개수와 미리 보기 줄 수, 팝업 창과 포스트잇을 그 자리에서 서로 바꾸기, 메뉴도 포스트잇 색으로
-- 더 빠르게: 메모가 많을 때 목록과 검색, 메모 바꾸기, 휴지통 열기. 가만히 있을 때 하는 일도 줄임
-- 고침: 다른 메모에 다녀오면 Ctrl+Z가 안 되던 것, 복제한 메모에 친 글이 원본에 들어가던 것, 표 칸의 앞 띄어쓰기가 없어지던 것, 늘 맨 위가 풀리던 것, 체크리스트를 붙이면 칸이 둘이 되던 것, 새 메모의 순서가 바뀌던 것, 제목을 연달아 바꾸면 [[링크]]가 안 따라오던 것
+- 고침: 구분선을 끌거나 왼쪽 칸을 여닫을 때 화면이 잠깐 새까맣게 변하던 문제 (배율이 다른 모니터를 함께 쓰는 일부 PC)
+- 고침: 테마가 바뀌는 순간 상관없는 자리에 창이 깜박 나타났다 사라지던 문제 (배율이 다른 모니터를 함께 쓰는 일부 PC)
+- 고침: 구분선을 왼쪽으로 끌 때 편집창 오른쪽에 검은 띠가 늘어나 보이던 문제
+- 환경 설정 → 테마에서 '밝은 테마만'·'어두운 테마만'을 고르면 [확인]을 누르기 전에도 '지금 다른 테마로'에 바로 적용됨
